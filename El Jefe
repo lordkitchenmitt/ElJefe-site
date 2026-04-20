@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Jefe – International Man of Mystery</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#0f172a;color:#e5e7eb}
+header{padding:60px 20px;text-align:center;background:linear-gradient(135deg,#1e293b,#020617)}
+h1{font-size:3rem;margin:0}
+h2{font-weight:normal;color:#94a3b8}
+section{max-width:800px;margin:auto;padding:40px 20px}
+.card{background:#111827;border-radius:16px;padding:30px;box-shadow:0 10px 25px rgba(0,0,0,.4)}
+footer{text-align:center;padding:30px;color:#94a3b8;font-size:.9rem}
+.badge{display:inline-block;background:#1f2937;border-radius:999px;padding:6px 12px;margin:4px;font-size:.8rem}
+</style>
+</head>
+<body><header>
+<h1>El Jefe</h1>
+<h2>International Man of Mystery</h2>
+<div>
+<span class="badge">Covert Operations</span>
+<span class="badge">Unknown Origins</span>
+<span class="badge">Questionable History</span>
+</div>
+</header><section>
+<div class="card">
+<h3>Origin Story</h3>
+<p>
+I was born in a vegetative state somewhere north of the river on the night that the dog wouldn't stop barking. 
+Since then, my life has been a blur of improbable adventures, suspicious coincidences, and the occasional international incident.
+</p>
+<p>
+Some say my past is classified. Others say it was misplaced in a filing cabinet in 1973. Either way, the truth remains elusive.
+</p>
+</div>
+</section><section>
+<div class="card">
+<h3>Capabilities</h3>
+<ul>
+<li>Operating in dimly lit rooms with dramatic lighting</li>
+<li>Knowing a guy who knows a guy</li>
+<li>Appearing unexpectedly in foreign countries</li>
+<li>Maintaining plausible deniability</li>
+<li>Ordering the right drink without looking at the menu</li>
+</ul>
+</div>
+</section><section>
+<div class="card">
+<h3>Contact</h3>
+<p>If you need to reach me, leave a coded message under a rock, whisper into the wind, or wait until the dog starts barking again.</p>
+</div>
+</section><footer>
+<p>© <span id="year"></span> El Jefe. All mysteries reserved.</p>
+</footer><script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script></body>
+</html>
